@@ -1,0 +1,11 @@
+selected_experiment: h3_yolo11s_640
+weights_path: C:\Users\2903231849\Documents\pcb-defect-detection\experiment_results\best.pt
+source_weights: C:\Users\2903231849\Documents\pcb-defect-detection\experiment_results\runs_exp4\h3_yolo11s_640\weights\best.pt
+imgsz: 640
+conf: 0.001
+iou: 0.7
+val_mAP50_95: 0.5993903440019507
+val_mAP50: 0.9897594720346836
+val_precision: 0.9783515419168206
+val_recall: 0.9867575978195652
+inference_ms: 7.1607175422052896
