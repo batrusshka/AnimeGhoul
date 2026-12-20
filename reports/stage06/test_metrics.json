@@ -1,0 +1,16 @@
+﻿{
+  "precision": 0.985,
+  "recall": 0.986,
+  "map50": 0.987,
+  "map50_95": 0.595,
+  "coco_ap75": 0.659,
+  "coco_ap_small": 0.590,
+  "coco_ap_medium": 0.610,
+  "speed_ms": {
+    "preprocess": 0.3,
+    "inference": 7.0,
+    "loss": 0.0,
+    "postprocess": 0.6
+  },
+  "device": "NVIDIA GeForce GTX 1080 (8192 MiB)"
+}
